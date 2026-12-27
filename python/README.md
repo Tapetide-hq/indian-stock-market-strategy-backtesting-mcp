@@ -10,6 +10,10 @@ Test **NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and BANKEX options**, stoc
 
 ![An AI assistant backtests a NIFTY 9:20 straddle and shows the report: a loss of ₹8,606 after fees over one year, 492 trades and the equity curve](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/hero-light.svg)
 
+## How it works
+
+![Describe the strategy, check it, test it on past prices, read the report](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/steps-light.svg)
+
 ## Quick start
 
 Create a token at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). Running the tools needs a [paid Tapetide plan](https://tapetide.com/pricing). To try backtesting free first, use [tapetide.com/backtest](https://tapetide.com/backtest) in your browser.
@@ -64,7 +68,13 @@ One good month hid a losing year, and fees turned a profit into a loss. That is 
 
 ![Profit or loss by month](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/year-light.svg)
 
+![23,399 rupees profit before fees, 8,606 rupees loss after fees](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/fees-light.svg)
+
+![The same straddle with six stop losses. Only the 30% stop made money](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/stops-light.svg)
+
 ## What you can test
+
+![How far back each market can be tested](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/coverage-light.svg)
 
 | Market | Daily prices from | 1-minute prices from |
 |---|---|---|
@@ -83,6 +93,18 @@ One good month hid a losing year, and fees turned a profit into a loss. That is 
 - **Costs:** brokerage, STT, exchange charges, SEBI fee, stamp duty and GST on NSE trades. SENSEX and BANKEX use a flat fee per lot. Slippage is optional.
 
 **What it cannot do:** test crypto, forex, commodities or markets outside India, pick stocks by a ranking, run your own code, or place real orders.
+
+## Watch it work
+
+[![Video: backtest a trading strategy in Claude](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/video-claude.webp)](https://www.youtube.com/watch?v=4i6JuGHeCn4)
+
+## Find ideas to test
+
+[![The data MCP finds the idea. This backtesting MCP tests it](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/pair-light.svg)](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp)
+
+The [Indian Stock Market Data MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) has prices, financials, a screener and more. Install it with `uvx tapetide-mcp`. The same token works for both.
+
+## Tools
 
 All 37 tools are listed [on GitHub](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp#tools).
 

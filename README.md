@@ -4,15 +4,15 @@
   <p><strong>Describe a trading strategy in plain English. See how it would have done on past NSE and BSE prices.</strong><br>
     Options, futures and stocks, from Claude, ChatGPT, Cursor, VS Code, Codex and Gemini CLI.</p>
   <p>
-    <a href="https://claude.ai/directory/connectors/tapetide-backtesting"><img src="docs/images/button-claude.svg" alt="Add to Claude" height="44"></a>
-    <a href="https://tapetide.com/backtest"><img src="docs/images/button-try.svg" alt="Try it in your browser" height="44"></a>
+    <a href="https://claude.ai/directory/connectors/tapetide-backtesting"><img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/button-claude.svg" alt="Add to Claude" height="44"></a>
+    <a href="https://tapetide.com/backtest"><img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/button-try.svg" alt="Try it in your browser" height="44"></a>
   </p>
   <p>
     <a href="https://www.npmjs.com/package/@tapetide/indian-stock-market-backtesting-mcp"><img src="https://img.shields.io/npm/v/@tapetide/indian-stock-market-backtesting-mcp?label=npm&color=0a8466" alt="npm version"></a>
     <a href="https://pypi.org/project/indian-stock-market-backtesting-mcp/"><img src="https://img.shields.io/pypi/v/indian-stock-market-backtesting-mcp?label=pypi&color=0a8466" alt="PyPI version"></a>
     <a href="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/actions/workflows/ci.yml"><img src="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
     <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.tapetide/indian-stock-market-backtesting-mcp"><img src="https://img.shields.io/badge/MCP_Registry-listed-0a8466" alt="Listed in the official MCP Registry"></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0a8466" alt="MIT license"></a>
+    <a href="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-0a8466" alt="MIT license"></a>
   </p>
   <p>
     <a href="https://tapetide.com/backtest">Website</a> ·
@@ -28,8 +28,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.svg">
-    <img src="docs/images/hero-light.svg" alt="An AI assistant backtests a NIFTY 9:20 straddle and shows the report: a loss of ₹8,606 after fees over one year, 492 trades and the equity curve" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/hero-dark.svg">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/hero-light.svg" alt="An AI assistant backtests a NIFTY 9:20 straddle and shows the report: a loss of ₹8,606 after fees over one year, 492 trades and the equity curve" width="100%">
   </picture>
 </p>
 
@@ -39,8 +39,8 @@ This is an open-source **MCP server for backtesting Indian stock market strategi
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/steps-dark.svg">
-    <img src="docs/images/steps-light.svg" alt="Describe the strategy, check it, test it on past prices, read the report" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/steps-dark.svg">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/steps-light.svg" alt="Describe the strategy, check it, test it on past prices, read the report" width="100%">
   </picture>
 </p>
 
@@ -48,8 +48,8 @@ This is an open-source **MCP server for backtesting Indian stock market strategi
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/year-dark.svg">
-    <img src="docs/images/year-light.svg" alt="Profit or loss by month: October 2026 made ₹45,080, but the full year lost ₹8,606" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/year-dark.svg">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/year-light.svg" alt="Profit or loss by month: October 2026 made ₹45,080, but the full year lost ₹8,606" width="100%">
   </picture>
 </p>
 
@@ -59,16 +59,16 @@ October 2026 alone looked great. The same rules lost money over the full year. A
   <tr>
     <td width="50%" valign="top">
       <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/fees-dark.svg">
-    <img src="docs/images/fees-light.svg" alt="₹23,399 profit before fees, ₹32,005 of fees, ₹8,606 loss after fees" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/fees-dark.svg">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/fees-light.svg" alt="₹23,399 profit before fees, ₹32,005 of fees, ₹8,606 loss after fees" width="100%">
   </picture>
       <br><strong>Fees are taken off for you</strong>
       <br>Brokerage, STT, exchange charges, SEBI fee, stamp duty and GST on NSE trades. Here they turned a profit into a loss.
     </td>
     <td width="50%" valign="top">
       <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/stops-dark.svg">
-    <img src="docs/images/stops-light.svg" alt="The same straddle with six stop losses. Only the 30% stop made money" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/stops-dark.svg">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/stops-light.svg" alt="The same straddle with six stop losses. Only the 30% stop made money" width="100%">
   </picture>
       <br><strong>Compare versions of one idea</strong>
       <br>Only the 30% stop made money here. When the values next to it lose, the profit may just be luck.
@@ -84,24 +84,24 @@ Every number above comes from real runs of this server: one lot, November 2025 t
   <tr>
     <td width="33%" valign="top">
       <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/strikes-dark.webp">
-    <img src="docs/images/strikes-light.webp" alt="Choosing the at-the-money strike of an option chain" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/strikes-dark.webp">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/strikes-light.webp" alt="Choosing the at-the-money strike of an option chain" width="100%">
   </picture>
       <br><strong>Pick your strikes</strong>
       <br>At the money, by percent from spot, by premium or by delta.
     </td>
     <td width="33%" valign="top">
       <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/reentry-dark.webp">
-    <img src="docs/images/reentry-light.webp" alt="A 25% stop loss is hit and the option is sold again" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/reentry-dark.webp">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/reentry-light.webp" alt="A 25% stop loss is hit and the option is sold again" width="100%">
   </picture>
       <br><strong>Add stops and re-entry</strong>
       <br>Stop loss, target, trailing stop, time exit, and when to get back in.
     </td>
     <td width="33%" valign="top">
       <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/signals-dark.webp">
-    <img src="docs/images/signals-light.webp" alt="Buying when two moving averages cross" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/signals-dark.webp">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/signals-light.webp" alt="Buying when two moving averages cross" width="100%">
   </picture>
       <br><strong>Enter on a signal</strong>
       <br>EMA, RSI, Supertrend, MACD, Bollinger Bands, opening range, India VIX and more.
@@ -111,8 +111,8 @@ Every number above comes from real runs of this server: one lot, November 2025 t
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/coverage-dark.svg">
-    <img src="docs/images/coverage-light.svg" alt="How far back each market can be tested, with daily and 1-minute prices" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/coverage-dark.svg">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/coverage-light.svg" alt="How far back each market can be tested, with daily and 1-minute prices" width="100%">
   </picture>
 </p>
 
@@ -258,8 +258,8 @@ Nothing to install. Add it [from Claude's directory](https://claude.ai/directory
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/apps-dark.webp">
-    <img src="docs/images/apps-light.webp" alt="Backtest results inside Claude and ChatGPT" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/apps-dark.webp">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/apps-light.webp" alt="Backtest results inside Claude and ChatGPT" width="100%">
   </picture>
 </p>
 
@@ -268,11 +268,11 @@ Nothing to install. Add it [from Claude's directory](https://claude.ai/directory
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=4i6JuGHeCn4"><img src="docs/images/video-claude.webp" alt="Video: backtest a trading strategy in Claude" width="100%"></a>
+      <a href="https://www.youtube.com/watch?v=4i6JuGHeCn4"><img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/video-claude.webp" alt="Video: backtest a trading strategy in Claude" width="100%"></a>
       <br><strong>Setup in Claude and 3 real tests</strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=8trtlHNEhEg"><img src="docs/images/video-idea.webp" alt="Video: check a trading idea before you put money in" width="100%"></a>
+      <a href="https://www.youtube.com/watch?v=8trtlHNEhEg"><img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/video-idea.webp" alt="Video: check a trading idea before you put money in" width="100%"></a>
       <br><strong>Got a trading idea? Check it first</strong>
     </td>
   </tr>
@@ -314,8 +314,8 @@ Compare a 20%, 30% and 40% stop on the same period in one table. Which five days
 
 <p align="center">
   <a href="https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/pair-dark.svg">
-    <img src="docs/images/pair-light.svg" alt="The Indian Stock Market Data MCP finds the idea. This backtesting MCP tests it." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/pair-dark.svg">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/pair-light.svg" alt="The Indian Stock Market Data MCP finds the idea. This backtesting MCP tests it." width="100%">
   </picture></a>
 </p>
 
@@ -402,7 +402,7 @@ A usual test goes `validate` → `run` → `status` → `result`. Your assistant
 - **What it can change.** Only your own Tapetide backtests and saved work. It cannot place trades, connect to a broker or move money.
 - **No runtime dependencies** in either package.
 - **Token.** Set `TAPETIDE_TOKEN` in your app's settings. Without it the server still starts and lists its tools.
-- **Found a security problem?** See [SECURITY.md](SECURITY.md).
+- **Found a security problem?** See [SECURITY.md](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/blob/main/SECURITY.md).
 
 ## FAQ
 
@@ -438,4 +438,4 @@ Bug reports and pull requests are welcome. For help with your account, write to 
 
 Backtests are simulations on past prices. Past results do not predict future results. This is not investment advice. Not affiliated with NSE, BSE or SEBI.
 
-[MIT license](LICENSE) · Made by [Tapetide](https://tapetide.com)
+[MIT license](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/blob/main/LICENSE) · Made by [Tapetide](https://tapetide.com)
