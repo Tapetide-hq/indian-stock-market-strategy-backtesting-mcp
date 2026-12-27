@@ -96,7 +96,7 @@ One good month hid a losing year, and fees turned a profit into a loss. That is 
 
 ## Watch it work
 
-[![Video: backtest a trading strategy in Claude](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/video-claude.webp)](https://www.youtube.com/watch?v=4i6JuGHeCn4)
+[![Video: got a trading idea? Check it before you put money in](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/video-idea.webp)](https://www.youtube.com/watch?v=8trtlHNEhEg)
 
 ## Find ideas to test
 
