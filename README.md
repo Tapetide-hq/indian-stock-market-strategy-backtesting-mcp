@@ -11,6 +11,7 @@
   <a href="https://pypi.org/project/indian-stock-market-backtesting-mcp/"><img src="https://img.shields.io/pypi/v/indian-stock-market-backtesting-mcp?label=pypi" alt="PyPI version" /></a>
   <a href="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/actions/workflows/ci.yml"><img src="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT license" /></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-tapetide-hq-indian-stock-market-strategy-backtesting-mcp-f8801d48"><img src="https://mcp-index.tensorblock.co/v1/servers/github-tapetide-hq-indian-stock-market-strategy-backtesting-mcp-f8801d48/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 <p align="center">
