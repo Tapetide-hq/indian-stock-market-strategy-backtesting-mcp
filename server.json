@@ -8,12 +8,12 @@
     "url": "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "indian-stock-market-backtesting-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"

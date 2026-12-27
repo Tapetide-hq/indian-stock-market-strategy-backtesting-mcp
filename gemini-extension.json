@@ -1,6 +1,6 @@
 {
   "name": "indian-stock-market-backtesting",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Backtest Indian stock market strategies: NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks, with fees, drawdown and every trade.",
   "mcpServers": {
     "indian-stock-market-backtesting": {
