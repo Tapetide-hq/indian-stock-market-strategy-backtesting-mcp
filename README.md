@@ -30,7 +30,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/hero-dark.svg">
-    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/hero-light.svg" alt="An AI assistant backtests a NIFTY 9:20 straddle and shows the report: a loss of ₹8,606 after fees over one year, 492 trades and the equity curve" width="100%">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/hero-light.svg" alt="An AI assistant backtests a Bank Nifty option strategy and shows the report: a profit of ₹67,090 after fees over 2022, 161 trades and the equity curve" width="100%">
   </picture>
 </p>
 
@@ -45,39 +45,39 @@ This is an open-source **MCP server for backtesting Indian stock market strategi
   </picture>
 </p>
 
-## Why test first
+## See the whole result
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/year-dark.svg">
-    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/year-light.svg" alt="Profit or loss by month: October 2026 made ₹45,080, but the full year lost ₹8,606" width="100%">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/year-light.svg" alt="Profit or loss by month in 2022: 9 of 12 months made money, and the full year made ₹67,090" width="100%">
   </picture>
 </p>
 
-October 2026 alone looked great. The same rules lost money over the full year. A backtest shows you that before you put money in.
+The example buys the Bank Nifty option near ₹100 that rises 50% first, with a 50% stop loss. In 2022 it made ₹67,090 after fees on one lot. The worst fall on the way was ₹19,615.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/fees-dark.svg">
-    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/fees-light.svg" alt="₹23,399 profit before fees, ₹32,005 of fees, ₹8,606 loss after fees" width="100%">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/fees-light.svg" alt="₹75,944 profit before fees, ₹8,854 of fees, ₹67,090 profit after fees" width="100%">
   </picture>
       <br><strong>Fees are taken off for you</strong>
-      <br>Brokerage, STT, exchange charges, SEBI fee, stamp duty and GST on NSE trades. Here they turned a profit into a loss.
+      <br>Brokerage, STT, exchange charges, SEBI fee, stamp duty and GST on NSE trades. The profit you see is what was left.
     </td>
     <td width="50%" valign="top">
       <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/stops-dark.svg">
-    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/stops-light.svg" alt="The same straddle with six stop losses. Only the 30% stop made money" width="100%">
+    <img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/stops-light.svg" alt="The same strategy with five stop losses, 30% to 70%, and the profit after fees of each" width="100%">
   </picture>
       <br><strong>Compare versions of one idea</strong>
-      <br>Only the 30% stop made money here. When the values next to it lose, the profit may just be luck.
+      <br>All five stop losses made money here. Try your own stops, times or strikes, and read the results side by side.
     </td>
   </tr>
 </table>
 
-Every number above comes from real runs of this server: one lot, November 2025 to October 2026, no slippage. [Open the full report](https://tapetide.com/backtest).
+Every number above comes from real runs of this server: one lot, January to December 2022, no slippage. It is one example, simulated on past prices. Past results do not predict future results. [Open the full report](https://tapetide.com/backtest).
 
 ## What you can test
 
@@ -273,10 +273,10 @@ Nothing to install. Add it [from Claude's directory](https://claude.ai/directory
 
 ## Prompts to try
 
-**Intraday options**
+**Intraday option buying**
 
 ```text
-Backtest this on NIFTY: sell the at-the-money straddle at 9:20 am, 25% stop loss on each leg, exit at 3:15 pm. Weekly expiry, 1 lot, from November 2025 to October 2026.
+Backtest this on BANKNIFTY: at 9:20 am, pick the call and the put trading closest to ₹100. Buy whichever one rises 50% first, with a 50% stop loss, and exit at 3:15 pm. One trade a day. Weekly expiry, 1 lot, from January 2022 to December 2022.
 ```
 
 **Iron condor**
@@ -300,7 +300,7 @@ Backtest this: buy RELIANCE shares when the 20-day EMA crosses above the 50-day 
 **Then dig deeper**
 
 ```text
-Compare a 20%, 30% and 40% stop on the same period in one table. Which five days lost the most, and what happened on each leg?
+Compare a 30%, 40% and 60% stop on the same period in one table. Which five days made the most, and what happened in each trade?
 ```
 
 ## Two servers, one workflow
@@ -316,7 +316,7 @@ Compare a 20%, 30% and 40% stop on the same period in one table. Which five days
 |---|---|---|
 | Use it to | Research stocks, sectors, funds and filings | Test a trading strategy on past prices |
 | Tools | 65 | 37 |
-| Example | "Which large companies have ROCE over 30% and little debt?" | "Sell the NIFTY straddle at 9:20 with a 25% stop. Test last year." |
+| Example | "Which large companies have ROCE over 30% and little debt?" | "Buy the Bank Nifty option near ₹100 that rises 50% first. Test 2022." |
 | Plan | Free for your first 7 days, then paid | Paid |
 | Install | `npx -y tapetide-mcp` | `npx -y @tapetide/indian-stock-market-backtesting-mcp` |
 | Learn more | [tapetide.com/mcp](https://tapetide.com/mcp) | [tapetide.com/backtest](https://tapetide.com/backtest) |

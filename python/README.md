@@ -8,7 +8,7 @@ Test **NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and BANKEX options**, stoc
 
 [Website](https://tapetide.com/backtest) · [GitHub](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp) · [Market data MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) · [npm](https://www.npmjs.com/package/@tapetide/indian-stock-market-backtesting-mcp)
 
-![An AI assistant backtests a NIFTY 9:20 straddle and shows the report: a loss of ₹8,606 after fees over one year, 492 trades and the equity curve](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/hero-light.svg)
+![An AI assistant backtests a Bank Nifty option strategy and shows the report: a profit of ₹67,090 after fees over 2022, 161 trades and the equity curve](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/hero-light.svg)
 
 ## How it works
 
@@ -44,19 +44,19 @@ claude mcp add indian-stock-market-backtesting -e TAPETIDE_TOKEN=your_token_here
 
 ## Example
 
-> Backtest this on NIFTY: sell the at-the-money straddle at 9:20 am, 25% stop loss on each leg, exit at 3:15 pm. Weekly expiry, 1 lot, from November 2025 to October 2026.
+> Backtest this on BANKNIFTY: at 9:20 am, pick the call and the put trading closest to ₹100. Buy whichever one rises 50% first, with a 50% stop loss, and exit at 3:15 pm. One trade a day. Weekly expiry, 1 lot, from January 2022 to December 2022.
 
 | Result | |
 |---|---|
-| Net profit or loss | **−₹8,606** |
-| Before fees | +₹23,399 |
-| Fees | −₹32,005 |
-| Trades | 492 |
-| Win rate | 35.77% |
-| Biggest drop from a high | −₹67,806 |
-| Best month | October 2026, +₹45,080 |
+| Net profit after fees | **+₹67,090** |
+| Before fees | +₹75,944 |
+| Fees | −₹8,854 |
+| Trades | 161 |
+| Win rate | 39.13% |
+| Biggest drop from a high | −₹19,615 |
+| Months in profit | 9 of 12 |
 
-One good month hid a losing year, and fees turned a profit into a loss. That is what a backtest is for. See the [full report](https://tapetide.com/backtest). This is a simulation on past prices.
+See the [full report](https://tapetide.com/backtest). This is one example, simulated on past prices. Past results do not predict future results.
 
 ### More to try
 
@@ -64,13 +64,13 @@ One good month hid a losing year, and fees turned a profit into a loss. That is 
 - "Sell a 20-delta NIFTY strangle at 9:30 with a 30% trailing stop on each leg, only when India VIX closed below 16 the day before. July to October 2026."
 - "On NIFTY futures, buy when a 5-minute candle closes above VWAP after 9:30, 40-point stop, exit at 3:15. June to October 2026."
 - "Buy RELIANCE when the 20-day EMA crosses above the 50-day, sell on the reverse cross. Last two years."
-- "Test that straddle with a 20%, 30% and 40% stop loss and compare them."
+- "Test the example above with a 30%, 40% and 60% stop loss and compare them."
 
 ![Profit or loss by month](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/year-light.svg)
 
-![23,399 rupees profit before fees, 8,606 rupees loss after fees](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/fees-light.svg)
+![₹75,944 profit before fees, ₹8,854 of fees, ₹67,090 profit after fees](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/fees-light.svg)
 
-![The same straddle with six stop losses. Only the 30% stop made money](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/stops-light.svg)
+![The same strategy with five stop losses, 30% to 70%, and the profit after fees of each](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/stops-light.svg)
 
 ## What you can test
 
