@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tapetide/indian-stock-market-backtesting-mcp",
+  "title": "Indian Stock Market Strategy Backtesting MCP",
+  "description": "Backtest NIFTY, BANKNIFTY, SENSEX options, futures and NSE stocks. Runs need a paid plan.",
+  "websiteUrl": "https://tapetide.com/backtest",
+  "repository": {
+    "url": "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "indian-stock-market-backtesting-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "TAPETIDE_TOKEN",
+          "description": "Personal token from https://tapetide.com/settings/tokens",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    },
+    {
+      "registryType": "pypi",
+      "identifier": "indian-stock-market-backtesting-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "uvx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "TAPETIDE_TOKEN",
+          "description": "Personal token from https://tapetide.com/settings/tokens",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

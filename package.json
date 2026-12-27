@@ -1,0 +1,35 @@
+{
+  "name": "indian-stock-market-backtesting-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.tapetide/indian-stock-market-backtesting-mcp",
+  "description": "Indian stock market strategy backtesting MCP server. Backtest NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks in plain English from Claude, Cursor, VS Code, Codex or any MCP client, with fees, drawdown and every trade.",
+  "type": "module",
+  "bin": {
+    "indian-stock-market-backtesting-mcp": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "files": ["dist/*.js", "catalog.json"],
+  "engines": { "node": ">=18" },
+  "keywords": [
+    "mcp", "mcp-server", "model-context-protocol", "backtesting", "backtest", "backtesting-mcp", "strategy-backtesting",
+    "indian-stock-market", "indian-stock-market-mcp", "nse", "bse", "nifty", "banknifty", "sensex", "finnifty",
+    "options-backtesting", "options-trading", "futures", "fno", "algo-trading", "trading-strategies", "quant",
+    "straddle", "strangle", "iron-condor", "claude", "chatgpt", "cursor", "codex", "gemini-cli", "ai-agent", "tapetide"
+  ],
+  "license": "MIT",
+  "author": "Tapetide <hello@tapetide.com> (https://tapetide.com)",
+  "homepage": "https://tapetide.com/backtest",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp.git"
+  },
+  "bugs": { "url": "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/issues" },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.7.0"
+  }
+}

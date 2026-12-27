@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "tapetide-backtesting",
+  "description": "Indian stock market strategy backtesting for Claude Code.",
+  "owner": { "name": "Tapetide", "email": "hello@tapetide.com", "url": "https://tapetide.com" },
+  "plugins": [
+    {
+      "name": "indian-stock-market-backtesting",
+      "source": "./",
+      "description": "Backtest Indian stock market strategies: NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks, with fees, drawdown and every trade.",
+      "category": "finance",
+      "tags": ["mcp", "backtesting", "indian-stock-market", "nse", "bse", "options"]
+    }
+  ]
+}

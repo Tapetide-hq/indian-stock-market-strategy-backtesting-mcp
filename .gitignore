@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tgz
+.env*
+key.pem
+.mcpregistry_*
+__pycache__/
+.pytest_cache/
+.venv/
+uv.lock

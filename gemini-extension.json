@@ -1,0 +1,19 @@
+{
+  "name": "indian-stock-market-backtesting",
+  "version": "1.0.0",
+  "description": "Backtest Indian stock market strategies: NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks, with fees, drawdown and every trade.",
+  "mcpServers": {
+    "indian-stock-market-backtesting": {
+      "command": "npx",
+      "args": ["-y", "indian-stock-market-backtesting-mcp"]
+    }
+  },
+  "settings": [
+    {
+      "name": "Tapetide token",
+      "description": "Personal token from https://tapetide.com/settings/tokens. Running tools needs a paid plan.",
+      "envVar": "TAPETIDE_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

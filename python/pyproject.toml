@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "indian-stock-market-backtesting-mcp"
+version = "1.0.0"
+description = "Indian stock market strategy backtesting MCP server. Backtest NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks in plain English from Claude, Cursor, Codex or any MCP client."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Tapetide", email = "hello@tapetide.com" }]
+dependencies = []
+keywords = [
+  "mcp", "mcp-server", "model-context-protocol", "backtesting", "backtest", "strategy-backtesting",
+  "indian-stock-market", "nse", "bse", "nifty", "banknifty", "sensex", "options-backtesting", "options-trading",
+  "futures", "algo-trading", "trading-strategies", "quant", "claude", "chatgpt", "cursor", "codex", "tapetide",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Office/Business :: Financial :: Investment",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://tapetide.com/backtest"
+Documentation = "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp#readme"
+Repository = "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp"
+Issues = "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/issues"
+
+[project.scripts]
+indian-stock-market-backtesting-mcp = "indian_stock_market_backtesting_mcp.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/indian_stock_market_backtesting_mcp"]
