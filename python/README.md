@@ -6,7 +6,9 @@ An **Indian stock market backtesting MCP server**. Describe a trading strategy i
 
 Test **NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and BANKEX options**, stock options, futures and NSE stocks, on daily or 1-minute bars. No code needed.
 
-[Website](https://tapetide.com/backtest) · [GitHub](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp) · [npm](https://www.npmjs.com/package/@tapetide/indian-stock-market-backtesting-mcp)
+[Website](https://tapetide.com/backtest) · [GitHub](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp) · [Market data MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) · [npm](https://www.npmjs.com/package/@tapetide/indian-stock-market-backtesting-mcp)
+
+![An AI assistant backtests a NIFTY 9:20 straddle and shows the report: a loss of ₹8,606 after fees over one year, 492 trades and the equity curve](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/hero-light.svg)
 
 ## Quick start
 
@@ -59,6 +61,8 @@ One good month hid a losing year, and fees turned a profit into a loss. That is 
 - "On NIFTY futures, buy when a 5-minute candle closes above VWAP after 9:30, 40-point stop, exit at 3:15. June to October 2026."
 - "Buy RELIANCE when the 20-day EMA crosses above the 50-day, sell on the reverse cross. Last two years."
 - "Test that straddle with a 20%, 30% and 40% stop loss and compare them."
+
+![Profit or loss by month](https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/year-light.svg)
 
 ## What you can test
 
