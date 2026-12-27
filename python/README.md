@@ -6,7 +6,7 @@ An **Indian stock market backtesting MCP server**. Describe a trading strategy i
 
 Test **NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and BANKEX options**, stock options, futures and NSE stocks, on daily or 1-minute bars. No code needed.
 
-[Website](https://tapetide.com/backtest) · [GitHub](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp) · [npm](https://www.npmjs.com/package/indian-stock-market-backtesting-mcp)
+[Website](https://tapetide.com/backtest) · [GitHub](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp)
 
 ## Quick start
 

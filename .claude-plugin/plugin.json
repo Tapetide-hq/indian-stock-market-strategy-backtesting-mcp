@@ -10,8 +10,8 @@
   "keywords": ["mcp", "backtesting", "indian stock market", "nifty", "options"],
   "mcpServers": {
     "indian-stock-market-backtesting": {
-      "command": "npx",
-      "args": ["-y", "indian-stock-market-backtesting-mcp"],
+      "command": "uvx",
+      "args": ["indian-stock-market-backtesting-mcp"],
       "env": { "TAPETIDE_TOKEN": "${TAPETIDE_TOKEN:-}" }
     }
   }

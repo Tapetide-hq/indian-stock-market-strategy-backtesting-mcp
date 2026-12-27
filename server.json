@@ -11,27 +11,13 @@
   "version": "1.0.0",
   "packages": [
     {
-      "registryType": "npm",
-      "identifier": "indian-stock-market-backtesting-mcp",
-      "version": "1.0.0",
-      "runtimeHint": "npx",
-      "transport": { "type": "stdio" },
-      "environmentVariables": [
-        {
-          "name": "TAPETIDE_TOKEN",
-          "description": "Personal token from https://tapetide.com/settings/tokens",
-          "isRequired": true,
-          "isSecret": true,
-          "format": "string"
-        }
-      ]
-    },
-    {
       "registryType": "pypi",
       "identifier": "indian-stock-market-backtesting-mcp",
       "version": "1.0.0",
       "runtimeHint": "uvx",
-      "transport": { "type": "stdio" },
+      "transport": {
+        "type": "stdio"
+      },
       "environmentVariables": [
         {
           "name": "TAPETIDE_TOKEN",

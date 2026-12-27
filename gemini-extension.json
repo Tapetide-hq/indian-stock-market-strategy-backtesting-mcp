@@ -4,8 +4,8 @@
   "description": "Backtest Indian stock market strategies: NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks, with fees, drawdown and every trade.",
   "mcpServers": {
     "indian-stock-market-backtesting": {
-      "command": "npx",
-      "args": ["-y", "indian-stock-market-backtesting-mcp"]
+      "command": "uvx",
+      "args": ["indian-stock-market-backtesting-mcp"]
     }
   },
   "settings": [
