@@ -1,15 +1,16 @@
 # Installation guide for AI agents
 
 1. Ask the user for a Tapetide token from https://tapetide.com/settings/tokens. Running tools needs a paid plan: https://tapetide.com/pricing
-2. Add this to the MCP client's config. It needs uv (https://docs.astral.sh/uv/):
+2. Add this to the MCP client's config. It needs Node.js 18 or later:
 
 ```json
 {
   "mcpServers": {
     "indian-stock-market-backtesting": {
-      "command": "uvx",
+      "command": "npx",
       "args": [
-        "indian-stock-market-backtesting-mcp"
+        "-y",
+        "@tapetide/indian-stock-market-backtesting-mcp"
       ],
       "env": {
         "TAPETIDE_TOKEN": "your_token_here"
@@ -19,6 +20,7 @@
 }
 ```
 
+   With Python 3.10 or later and uv, use `"command": "uvx"` and `"args": ["indian-stock-market-backtesting-mcp"]` instead.
 3. Restart the client and call `backtest.plan`. It returns the account's limits, and does not use a backtest.
 
 | Message | Fix |

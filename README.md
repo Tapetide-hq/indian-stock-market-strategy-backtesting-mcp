@@ -7,6 +7,7 @@
 <p align="center"><strong>Backtest NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks from your AI assistant.</strong></p>
 
 <p align="center">
+  <a href="https://www.npmjs.com/package/@tapetide/indian-stock-market-backtesting-mcp"><img src="https://img.shields.io/npm/v/@tapetide/indian-stock-market-backtesting-mcp?label=npm" alt="npm version" /></a>
   <a href="https://pypi.org/project/indian-stock-market-backtesting-mcp/"><img src="https://img.shields.io/pypi/v/indian-stock-market-backtesting-mcp?label=pypi" alt="PyPI version" /></a>
   <a href="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/actions/workflows/ci.yml"><img src="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT license" /></a>
@@ -31,15 +32,35 @@ Test **NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and BANKEX options**, stoc
 
 **1. Get a token.** Create a token at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). Running the tools needs a [paid Tapetide plan](https://tapetide.com/pricing). To try backtesting free first, use [tapetide.com/backtest](https://tapetide.com/backtest) in your browser.
 
-**2. Add the server to your app.** You need [uv](https://docs.astral.sh/uv/getting-started/installation/), which also sets up Python for you.
+**2. Add the server to your app.** You need Node.js 18 or later, or Python 3.10 or later with [uv](https://docs.astral.sh/uv/).
 
 **Claude Code**
 
 ```bash
-claude mcp add indian-stock-market-backtesting -e TAPETIDE_TOKEN=your_token_here -- uvx indian-stock-market-backtesting-mcp
+claude mcp add indian-stock-market-backtesting -e TAPETIDE_TOKEN=your_token_here -- npx -y @tapetide/indian-stock-market-backtesting-mcp
 ```
 
 **Claude Desktop, Cursor, Windsurf, Cline, Kiro and most other apps**
+
+```json
+{
+  "mcpServers": {
+    "indian-stock-market-backtesting": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@tapetide/indian-stock-market-backtesting-mcp"
+      ],
+      "env": {
+        "TAPETIDE_TOKEN": "your_token_here"
+      }
+    }
+  }
+}
+```
+
+<details>
+<summary><strong>Python (uvx)</strong></summary>
 
 ```json
 {
@@ -57,6 +78,8 @@ claude mcp add indian-stock-market-backtesting -e TAPETIDE_TOKEN=your_token_here
 }
 ```
 
+</details>
+
 <details>
 <summary><strong>VS Code</strong></summary>
 
@@ -66,9 +89,10 @@ Add this to `.vscode/mcp.json`:
 {
   "servers": {
     "indian-stock-market-backtesting": {
-      "command": "uvx",
+      "command": "npx",
       "args": [
-        "indian-stock-market-backtesting-mcp"
+        "-y",
+        "@tapetide/indian-stock-market-backtesting-mcp"
       ],
       "env": {
         "TAPETIDE_TOKEN": "your_token_here"
@@ -87,8 +111,8 @@ Add this to `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.indian-stock-market-backtesting]
-command = "uvx"
-args = ["indian-stock-market-backtesting-mcp"]
+command = "npx"
+args = ["-y", "@tapetide/indian-stock-market-backtesting-mcp"]
 env = { TAPETIDE_TOKEN = "your_token_here" }
 ```
 

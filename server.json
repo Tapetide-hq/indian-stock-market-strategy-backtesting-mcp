@@ -8,12 +8,30 @@
     "url": "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@tapetide/indian-stock-market-backtesting-mcp",
+      "version": "1.0.2",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TAPETIDE_TOKEN",
+          "description": "Personal token from https://tapetide.com/settings/tokens",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    },
     {
       "registryType": "pypi",
       "identifier": "indian-stock-market-backtesting-mcp",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"

@@ -1,6 +1,6 @@
 {
-  "name": "indian-stock-market-backtesting-mcp",
-  "version": "1.0.1",
+  "name": "@tapetide/indian-stock-market-backtesting-mcp",
+  "version": "1.0.2",
   "mcpName": "com.tapetide/indian-stock-market-backtesting-mcp",
   "description": "Indian stock market strategy backtesting MCP server. Backtest NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks in plain English from Claude, Cursor, VS Code, Codex or any MCP client, with fees, drawdown and every trade.",
   "type": "module",
