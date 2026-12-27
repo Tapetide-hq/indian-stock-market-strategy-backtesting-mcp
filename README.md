@@ -21,7 +21,7 @@
     <a href="#what-you-can-test">What you can test</a> ·
     <a href="#tools">37 tools</a> ·
     <a href="https://tapetide.com/mcp/guides/backtest-options-strategy-claude">Guide</a> ·
-    <a href="https://www.youtube.com/watch?v=4i6JuGHeCn4">Video</a> ·
+    <a href="https://www.youtube.com/watch?v=8trtlHNEhEg">Video</a> ·
     <a href="https://tapetide.com/pricing">Pricing</a> ·
     <a href="https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp">Market data MCP</a>
   </p>
@@ -266,18 +266,10 @@ Nothing to install. Add it [from Claude's directory](https://claude.ai/directory
 
 ## Watch it work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=4i6JuGHeCn4"><img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/video-claude.webp" alt="Video: backtest a trading strategy in Claude" width="100%"></a>
-      <br><strong>Setup in Claude and 3 real tests</strong>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=8trtlHNEhEg"><img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/video-idea.webp" alt="Video: check a trading idea before you put money in" width="100%"></a>
-      <br><strong>Got a trading idea? Check it first</strong>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=8trtlHNEhEg"><img src="https://raw.githubusercontent.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/main/docs/images/video-idea.webp" alt="Video: got a trading idea? Check it before you put money in" width="720"></a>
+  <br><strong>Got a trading idea? Check it before you put money in</strong>
+</p>
 
 ## Prompts to try
 
