@@ -13,6 +13,7 @@
     <a href="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/actions/workflows/ci.yml"><img src="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
     <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.tapetide/indian-stock-market-backtesting-mcp"><img src="https://img.shields.io/badge/MCP_Registry-listed-0a8466" alt="Listed in the official MCP Registry"></a>
     <a href="https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-0a8466" alt="MIT license"></a>
+    <a href="https://glama.ai/mcp/servers/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp"><img src="https://glama.ai/mcp/servers/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/badges/score.svg" alt="Glama score"></a>
   </p>
   <p>
     <a href="https://tapetide.com/backtest">Website</a> ·
@@ -424,6 +425,10 @@ A usual test goes `validate` → `run` → `status` → `result`. Your assistant
 - [What is India VIX?](https://tapetide.com/learn/what-is-india-vix)
 - [Setup guides for every app](https://tapetide.com/mcp)
 - [Tapetide on YouTube](https://www.youtube.com/@tapetide)
+
+## Try it on Glama
+
+On the [Glama listing](https://glama.ai/mcp/servers/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp) you can browse the tools, see the quality score and test the server online before you install it.
 
 ## Development
 
