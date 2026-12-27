@@ -12,7 +12,7 @@
     "test": "npm run build && node --test test/*.test.mjs",
     "prepublishOnly": "npm test"
   },
-  "files": ["dist/*.js", "catalog.json"],
+  "files": ["dist/*.js", "catalog.json", "README.md", "LICENSE"],
   "engines": { "node": ">=18" },
   "keywords": [
     "mcp", "mcp-server", "model-context-protocol", "backtesting", "backtest", "backtesting-mcp", "strategy-backtesting",
