@@ -142,7 +142,7 @@ Every number above comes from real runs of this server: one lot, January to Dece
 
 ## Quick start
 
-**1. Get a token.** Create one at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). Running the tools needs a [paid Tapetide plan](https://tapetide.com/pricing). To try it free first, run up to 3 backtests a day at [tapetide.com/backtest](https://tapetide.com/backtest).
+**1. Get a token.** Create one at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). The free Tapetide plan includes 3 backtests a day and 10 a month. [Pro and Pro+](https://tapetide.com/pricing) include more. Backtests you run at [tapetide.com/backtest](https://tapetide.com/backtest) are in the same count.
 
 **2. Add the server to your app.** You need Node.js 18 or later, or Python 3.10 or later with [uv](https://docs.astral.sh/uv/).
 
@@ -317,7 +317,7 @@ Compare a 30%, 40% and 60% stop on the same period in one table. Which five days
 | Use it to | Research stocks, sectors, funds and filings | Test a trading strategy on past prices |
 | Tools | 65 | 37 |
 | Example | "Which large companies have ROCE over 30% and little debt?" | "Buy the Bank Nifty option near ₹100 that rises 50% first. Test 2022." |
-| Plan | Free for your first 7 days, then paid | Paid |
+| Plan | Free for your first 7 days, then paid | Free: 3 backtests a day, 10 a month. More on Pro and Pro+ |
 | Install | `npx -y tapetide-mcp` | `npx -y @tapetide/indian-stock-market-backtesting-mcp` |
 | Learn more | [tapetide.com/mcp](https://tapetide.com/mcp) | [tapetide.com/backtest](https://tapetide.com/backtest) |
 
@@ -399,7 +399,7 @@ A usual test goes `validate` → `run` → `status` → `result`. Your assistant
 
 ## FAQ
 
-**Is it free?** The code is open source under the MIT license. Running the tools needs a [paid Tapetide plan](https://tapetide.com/pricing). In the browser you can run up to 3 backtests a day free.
+**Is it free?** The code is open source under the MIT license. The free Tapetide plan includes 3 backtests a day and 10 a month, in your AI app and in the browser together. From 1 January 2027 it tests the last 2 years. [Pro and Pro+](https://tapetide.com/pricing) include more.
 
 **Can I backtest BANKNIFTY weekly options?** Yes, for the dates when the exchange listed weekly expiries. Monthly expiries are covered too.
 

@@ -20,7 +20,7 @@ from . import __version__
 NAME = "indian-stock-market-backtesting-mcp"
 TOKEN_HELP = (
     "Create a token at https://tapetide.com/settings/tokens and set it as TAPETIDE_TOKEN. "
-    "Running tools needs a paid Tapetide plan: https://tapetide.com/pricing"
+    "The free plan includes 3 backtests a day and 10 a month: https://tapetide.com/pricing"
 )
 DEFAULT_URL = "https://backtest-mcp.tapetide.com"
 PROTOCOL_VERSIONS = ("2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05")

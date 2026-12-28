@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.tapetide/indian-stock-market-backtesting-mcp",
   "title": "Indian Stock Market Strategy Backtesting MCP",
-  "description": "Backtest NIFTY, BANKNIFTY, SENSEX options, futures and NSE stocks. Runs need a paid plan.",
+  "description": "Backtest NIFTY, BANKNIFTY, SENSEX options, futures and NSE stocks. Free: 3 a day.",
   "websiteUrl": "https://tapetide.com/backtest",
   "repository": {
     "url": "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp",

@@ -1,6 +1,6 @@
 # Installation guide for AI agents
 
-1. Ask the user for a Tapetide token from https://tapetide.com/settings/tokens. Running tools needs a paid plan: https://tapetide.com/pricing
+1. Ask the user for a Tapetide token from https://tapetide.com/settings/tokens. The free plan includes 3 backtests a day and 10 a month: https://tapetide.com/pricing
 2. Add this to the MCP client's config. It needs Node.js 18 or later:
 
 ```json
@@ -27,4 +27,4 @@
 |---|---|
 | `TAPETIDE_TOKEN is not set` | Add the token to `env` |
 | `Tapetide did not accept this TAPETIDE_TOKEN` | Create a new token |
-| `available on paid plans only` | The account is on the free plan |
+| `daily backtest run limit` or `monthly backtest run limit` | The plan's backtests are used up; the answer says when they start again |
