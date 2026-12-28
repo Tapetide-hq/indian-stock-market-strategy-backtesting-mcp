@@ -16,7 +16,7 @@ Test **NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and BANKEX options**, stoc
 
 ## Quick start
 
-Create a token at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). Running the tools needs a [paid Tapetide plan](https://tapetide.com/pricing). To try backtesting free first, use [tapetide.com/backtest](https://tapetide.com/backtest) in your browser.
+Create a token at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). The free Tapetide plan includes 3 backtests a day and 10 a month. [Pro and Pro+](https://tapetide.com/pricing) include more. Backtests you run at [tapetide.com/backtest](https://tapetide.com/backtest) are in the same count.
 
 Add this to your MCP client's config:
 

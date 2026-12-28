@@ -11,7 +11,7 @@
   "settings": [
     {
       "name": "Tapetide token",
-      "description": "Personal token from https://tapetide.com/settings/tokens. Running tools needs a paid plan.",
+      "description": "Personal token from https://tapetide.com/settings/tokens. The free plan includes 3 backtests a day.",
       "envVar": "TAPETIDE_TOKEN",
       "sensitive": true
     }
