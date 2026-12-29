@@ -22,7 +22,6 @@
     <a href="#tools">37 tools</a> ·
     <a href="https://tapetide.com/mcp/guides/backtest-options-strategy-claude">Guide</a> ·
     <a href="https://www.youtube.com/watch?v=8trtlHNEhEg">Video</a> ·
-    <a href="https://tapetide.com/pricing">Pricing</a> ·
     <a href="https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp">Market data MCP</a>
   </p>
 </div>
@@ -142,7 +141,7 @@ Every number above comes from real runs of this server: one lot, January to Dece
 
 ## Quick start
 
-**1. Get a token.** Create one at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). The free Tapetide plan includes 3 backtests a day and 10 a month. [Pro and Pro+](https://tapetide.com/pricing) include more. Backtests you run at [tapetide.com/backtest](https://tapetide.com/backtest) are in the same count.
+**1. Get a token.** Create one at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). It works on the free plan too.
 
 **2. Add the server to your app.** You need Node.js 18 or later, or Python 3.10 or later with [uv](https://docs.astral.sh/uv/).
 
@@ -317,7 +316,6 @@ Compare a 30%, 40% and 60% stop on the same period in one table. Which five days
 | Use it to | Research stocks, sectors, funds and filings | Test a trading strategy on past prices |
 | Tools | 65 | 37 |
 | Example | "Which large companies have ROCE over 30% and little debt?" | "Buy the Bank Nifty option near ₹100 that rises 50% first. Test 2022." |
-| Plan | Free for your first 7 days, then paid | Free: 3 backtests a day, 10 a month. More on Pro and Pro+ |
 | Install | `npx -y tapetide-mcp` | `npx -y @tapetide/indian-stock-market-backtesting-mcp` |
 | Learn more | [tapetide.com/mcp](https://tapetide.com/mcp) | [tapetide.com/backtest](https://tapetide.com/backtest) |
 
@@ -352,7 +350,7 @@ A usual test goes `validate` → `run` → `status` → `result`. Your assistant
 | `backtest.active_backtests` | Count your running and queued backtests |
 | `backtest.cancel` | Stop a run that has not finished |
 | `backtest.delete` | Delete a run and its report |
-| `backtest.plan` | Your limits and how much you have used |
+| `backtest.plan` | Your account and how many runs are going |
 
 ### Read the results
 
@@ -391,7 +389,7 @@ A usual test goes `validate` → `run` → `status` → `result`. Your assistant
 
 ## Privacy and security
 
-- **Where it runs.** Backtests run on Tapetide's servers, where the market data is. Your requests and your token go there over HTTPS, and nowhere else. See the [privacy policy](https://tapetide.com/privacy).
+- **Your data.** See the [privacy policy](https://tapetide.com/privacy).
 - **What it can change.** Only your own Tapetide backtests and saved work. It cannot place trades, connect to a broker or move money.
 - **No runtime dependencies** in either package.
 - **Token.** Set `TAPETIDE_TOKEN` in your app's settings. Without it the server still starts and lists its tools.
@@ -399,7 +397,7 @@ A usual test goes `validate` → `run` → `status` → `result`. Your assistant
 
 ## FAQ
 
-**Is it free?** The code is open source under the MIT license. The free Tapetide plan includes 3 backtests a day and 10 a month, in your AI app and in the browser together. From 1 January 2027 it tests the last 2 years. [Pro and Pro+](https://tapetide.com/pricing) include more.
+**Is it free?** The code is open source under the MIT license, and it works on the free Tapetide plan too.
 
 **Can I backtest BANKNIFTY weekly options?** Yes, for the dates when the exchange listed weekly expiries. Monthly expiries are covered too.
 

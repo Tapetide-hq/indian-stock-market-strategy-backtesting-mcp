@@ -16,7 +16,7 @@ Test **NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, SENSEX and BANKEX options**, stoc
 
 ## Quick start
 
-Create a token at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). The free Tapetide plan includes 3 backtests a day and 10 a month. [Pro and Pro+](https://tapetide.com/pricing) include more. Backtests you run at [tapetide.com/backtest](https://tapetide.com/backtest) are in the same count.
+Create a token at [tapetide.com/settings/tokens](https://tapetide.com/settings/tokens). It works on the free plan too.
 
 Add this to your MCP client's config:
 
@@ -110,7 +110,7 @@ All 37 tools are listed [on GitHub](https://github.com/Tapetide-hq/indian-stock-
 
 ## Privacy and security
 
-- Backtests run on Tapetide's servers, where the market data is. Your requests and your token go there over HTTPS. Nothing is sent anywhere else. See the [privacy policy](https://tapetide.com/privacy).
+- Your data: see the [privacy policy](https://tapetide.com/privacy).
 - The packages have no runtime dependencies.
 - The tools can only change your own Tapetide backtests and saved work. They cannot place trades, connect to a broker or move money.
 - Found a security problem? See [SECURITY.md](https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp/blob/main/SECURITY.md).

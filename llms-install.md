@@ -1,6 +1,6 @@
 # Installation guide for AI agents
 
-1. Ask the user for a Tapetide token from https://tapetide.com/settings/tokens. The free plan includes 3 backtests a day and 10 a month: https://tapetide.com/pricing
+1. Ask the user for a Tapetide token from https://tapetide.com/settings/tokens. It works on the free plan too.
 2. Add this to the MCP client's config. It needs Node.js 18 or later:
 
 ```json
@@ -21,10 +21,10 @@
 ```
 
    With Python 3.10 or later and uv, use `"command": "uvx"` and `"args": ["indian-stock-market-backtesting-mcp"]` instead.
-3. Restart the client and call `backtest.plan`. It returns the account's limits, and does not use a backtest.
+3. Restart the client and call `backtest.plan`. It answers when the token works, and does not start a backtest.
 
 | Message | Fix |
 |---|---|
 | `TAPETIDE_TOKEN is not set` | Add the token to `env` |
 | `Tapetide did not accept this TAPETIDE_TOKEN` | Create a new token |
-| `daily backtest run limit` or `monthly backtest run limit` | The plan's backtests are used up; the answer says when they start again |
+| `daily backtest run limit` or `monthly backtest run limit` | No more backtests for now; the answer says when they start again |

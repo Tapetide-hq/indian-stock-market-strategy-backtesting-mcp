@@ -2,18 +2,18 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.tapetide/indian-stock-market-backtesting-mcp",
   "title": "Indian Stock Market Strategy Backtesting MCP",
-  "description": "Backtest NIFTY, BANKNIFTY, SENSEX options, futures and NSE stocks. Free: 3 a day.",
+  "description": "Backtest NIFTY, BANKNIFTY, SENSEX options, futures and NSE stocks.",
   "websiteUrl": "https://tapetide.com/backtest",
   "repository": {
     "url": "https://github.com/Tapetide-hq/indian-stock-market-strategy-backtesting-mcp",
     "source": "github"
   },
-  "version": "1.0.4",
+  "version": "1.0.5",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@tapetide/indian-stock-market-backtesting-mcp",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
@@ -31,7 +31,7 @@
     {
       "registryType": "pypi",
       "identifier": "indian-stock-market-backtesting-mcp",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
