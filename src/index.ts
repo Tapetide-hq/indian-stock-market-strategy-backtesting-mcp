@@ -1,8 +1,7 @@
 /**
  * Indian Stock Market Strategy Backtesting MCP server (stdio).
  *
- * Speaks MCP over stdin/stdout, one JSON message per line. Backtests run on
- * Tapetide's servers at backtest-mcp.tapetide.com, signed in with your
+ * Speaks MCP over stdin/stdout, one JSON message per line. Signed in with your
  * TAPETIDE_TOKEN. Without a working token the server still starts and lists its
  * tools, so a client or a directory can look before anyone signs up.
  */
@@ -12,7 +11,7 @@ import { createInterface } from "node:readline";
 
 export const TOKEN_HELP =
   "Create a token at https://tapetide.com/settings/tokens and set it as TAPETIDE_TOKEN. " +
-  "The free plan includes 3 backtests a day and 10 a month: https://tapetide.com/pricing";
+  "It works on the free plan too.";
 
 const DEFAULT_URL = "https://backtest-mcp.tapetide.com";
 const PROTOCOL_VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"];

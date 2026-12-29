@@ -1,7 +1,7 @@
 {
   "name": "indian-stock-market-backtesting",
   "displayName": "Indian Stock Market Strategy Backtesting",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Backtest Indian stock market strategies: NIFTY, BANKNIFTY and SENSEX options, futures and NSE stocks, with fees, drawdown and every trade.",
   "author": { "name": "Tapetide", "email": "hello@tapetide.com", "url": "https://tapetide.com" },
   "homepage": "https://tapetide.com/backtest",
